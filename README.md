@@ -1,6 +1,7 @@
 # Jorge Tuda Ortiz
 
 [Portfolio ↗](https://jtudaortiz.github.io/) · English / Español
+[Guía rápida de edición en español](GUIA.md) · [Añadir un proyecto](GUIA.md#3-ampliar-el-catálogo)
 
 Personal portfolio | Transport Planning, Demand Modelling, Mobility Analytics.
 
